@@ -41,6 +41,7 @@ Directories, datasets and statistics for understanding where schools are and how
 Places to play, preserve and learn from small, old and offbeat games.
 
 - **[DAILY ROM](https://dailyrom.games/)** (maintainer): Small retro puzzle games that are free, with no ads and no accounts. Also available on Google Play and Steam.
+- [Ant Games](https://antgames.ai/) **(author)**: A collection of four free original browser games—including Bridge Stress Test (physics bridge-building simulation), Warship Workshop (3D warship builder and space auto battler), Scarecrow Smasher, and Star Against the Dark—that play in the browser with no sign-up, nothing to install, and no pay to win.
 - [itch.io](https://itch.io/): The home of indie and experimental games, with a large catalogue of free browser games.
 - [Internet Archive Software Library](https://archive.org/details/softwarelibrary): A large archive of classic software and games that can run in the browser.
 - [EmulatorJS](https://emulatorjs.org/): An open-source emulator front end for running retro games in a web page.
