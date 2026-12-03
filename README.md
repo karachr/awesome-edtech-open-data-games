@@ -46,6 +46,7 @@ Places to play, preserve and learn from small, old and offbeat games.
 - [EmulatorJS](https://emulatorjs.org/): An open-source emulator front end for running retro games in a web page.
 - [js-dos](https://js-dos.com/): A DOS emulator for the web, used to run classic PC games in the browser.
 - [RetroArch](https://www.retroarch.com/): A free front end for emulators, game engines and media players.
+- [Puzzle Fern](https://puzzlefern.com/): 26 ad-free deterministic browser logic, number, geography, and word puzzles (Nonogram, Hashi, Suguru, Farflung) with no accounts or popups.
 
 ## Game Development Tools and Engines
 
