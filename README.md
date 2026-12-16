@@ -59,6 +59,7 @@ Engines, libraries and asset sources for building small games.
 - [Kenney](https://kenney.nl/): High-quality game assets released under permissive licences.
 - [OpenGameArt](https://opengameart.org/): A community library of freely licensed art, sound and music.
 - [Lospec](https://lospec.com/): Pixel art palettes, tutorials and tools.
+- [PixelArtHive](https://pixelarthive.com/gif-to-sprite-sheet): A free, browser-based converter for turning a GIF animation into a sprite sheet for a small game.
 
 ---
 
