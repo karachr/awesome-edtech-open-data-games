@@ -45,6 +45,7 @@ Places to play, preserve and learn from small, old and offbeat games.
 - [Internet Archive Software Library](https://archive.org/details/softwarelibrary): A large archive of classic software and games that can run in the browser.
 - [EmulatorJS](https://emulatorjs.org/): An open-source emulator front end for running retro games in a web page.
 - [js-dos](https://js-dos.com/): A DOS emulator for the web, used to run classic PC games in the browser.
+- [Paper Generals](https://papergenerals.com/) (author): Free, open-source browser app for playing and learning Chess, Chinese Chess (Xiangqi), and Japanese Shogi with hand-drawn pieces, puzzles, and printable boards.
 - [RetroArch](https://www.retroarch.com/): A free front end for emulators, game engines and media players.
 
 ## Game Development Tools and Engines
